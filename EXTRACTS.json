@@ -1,0 +1,62 @@
+{
+  "description": "Selected existing output fields. Array indices start at zero. Each source record is identified by its SHA-256.",
+  "records": [
+    {
+      "record": "A/checks/out-r2/families.json",
+      "sha256": "b49567932d6b03547a2e41fc3c14a8d88b2617dd5ccca120eb25d07b287bf412",
+      "fields": {
+        "c7/hits_E_le_0.7pct": [
+          1.8084495664661236e-06
+        ]
+      }
+    },
+    {
+      "record": "B/out/c7.jsonl",
+      "sha256": "e7b83fa37a6d2648a10fd1d62cf6bef5ee4d529ecc50eae4db3a50ed82a31b09",
+      "fields": {
+        "3/fit": {
+          "w0": -0.8310203846064548,
+          "wa": -0.6776100053956449,
+          "om": 0.3036112545511622,
+          "H0": 1.0054643166935027,
+          "E": 0.005464316708855914,
+          "E_pct_rounded": 0.5,
+          "top3_spread": 1.719289262173962e-09,
+          "k5_pass": true,
+          "optimizer_success": true,
+          "sector": true,
+          "starts_E": [
+            0.005464316708855914,
+            0.0054643184281451766,
+            0.005464317020991317,
+            0.0054669248540534,
+            0.005585387841149825,
+            0.0054645406768905275,
+            0.005612082906284317,
+            0.005613125372151253,
+            0.007294922203974616
+          ],
+          "restart_E": 0.005464316708855914
+        },
+        "3/p": [
+          1.8084495664661239e-06
+        ]
+      }
+    },
+    {
+      "record": "B/out/anchored.jsonl",
+      "sha256": "f6f374c238a4cd34bf4b611a9917ac32d5d112c5b1b8f904846b1dfa8e784768",
+      "fields": {
+        "10/da": 0.036874540847429166,
+        "20/da": 0.33985501760476955
+      }
+    },
+    {
+      "record": "B/B-REPORT.md",
+      "sha256": "c9213787f395587335235baec69fb3b6cec909e02c0d6e0d838649e536cceb6a",
+      "fields": {
+        "C6 excerpt": "With the cliff removed, field reflection gives the positive exponential parameter 1/M exactly. Small finite κ is not uniformly negligible because the field excursion also enters the exponential cliff. Of the finite-κ comparisons that reach the target, some miss the component tolerance (see the three failed entries in the readout). The sampled plateau points within the figure mask have peak raw E **0.10063%**. None exceeds the registered upper-envelope margin where interpolation is supported. An admissible low-error plateau outside the plotted w0 mask falls outside the claimed sector. The red boundary is visible in the figure; the author-selected parameter triples and the underlying envelope construction were not located in the fixed source."
+      }
+    }
+  ]
+}
